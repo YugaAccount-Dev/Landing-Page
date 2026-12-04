@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f8f7fc" />
+    <meta name="description" content="Create a FlowTask demo account and discover a clearer way to organize your work." />
+    <meta property="og:title" content="Create your FlowTask account" />
+    <meta property="og:description" content="A calmer workspace for your tasks, projects, and progress." />
+    <meta property="og:type" content="website" />
+    <title>Create your FlowTask account</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="signup-body">
+    <main class="signup-page">
+      <a class="brand signup-brand" href="index.html" aria-label="FlowTask home"><span class="brand-mark"><i data-lucide="command"></i></span><span>flowtask</span></a>
+      <div class="signup-layout">
+        <section class="signup-aside"><div class="signup-aside-content"><span class="eyebrow">A calmer way to work</span><h1>Make space for<br /><span>your best work.</span></h1><p>Bring your tasks, projects, and plans together in one clear workspace.</p><div class="signup-quote"><i data-lucide="sparkles"></i><span>One workspace. Clear priorities.<br />Meaningful progress.</span></div></div><div class="signup-art" aria-hidden="true"><div class="art-card art-card-back"><span></span><span></span><span></span></div><div class="art-card art-card-front"><i data-lucide="circle-check"></i><b>A little more focus</b><small>Today’s priorities, sorted.</small><div class="art-progress"><i></i></div><div class="art-task"><span>✓</span> Project plan <small>Done</small></div><div class="art-task"><span></span> Draft homepage <small>Next</small></div></div><span class="art-star">✳</span></div></section>
+        <section class="signup-form-panel"><div class="signup-form-wrap"><a class="back-link" href="index.html"><i data-lucide="arrow-left"></i> Back to home</a><span class="eyebrow">Your flow starts here</span><h2>Create your FlowTask account.</h2><p class="signup-intro">Start with a little more clarity in your day.</p>
+          <div class="form-demo-note"><i data-lucide="info"></i> Frontend demo only — no account is created or stored.</div>
+          <form id="signup-form" novalidate>
+            <div class="form-field"><label for="full-name">Full name</label><input id="full-name" name="name" type="text" autocomplete="name" placeholder="Alex Morgan" required minlength="2" /><span class="field-error" id="name-error"></span></div>
+            <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required /><span class="field-error" id="email-error"></span></div>
+            <div class="form-field"><label for="password">Password</label><div class="password-input"><input id="password" name="password" type="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8" /><button type="button" class="password-toggle" aria-label="Show password" aria-pressed="false"><i data-lucide="eye"></i></button></div><span class="password-hint">Use at least 8 characters.</span><span class="field-error" id="password-error"></span></div>
+            <fieldset class="form-field account-type"><legend>Account type</legend><label class="radio-card selected"><input type="radio" name="accountType" value="Personal" checked /><span class="radio-custom"></span><span><b>Personal</b><small>Just me</small></span><i data-lucide="user-round"></i></label><label class="radio-card"><input type="radio" name="accountType" value="Team" /><span class="radio-custom"></span><span><b>Team</b><small>Work together</small></span><i data-lucide="users-round"></i></label></fieldset>
+            <button type="submit" class="button button-primary signup-submit"><span>Create account</span><i data-lucide="arrow-right"></i></button>
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+          <p class="signin-prompt">Already have an account? <a href="index.html#signin" data-signin>Sign in</a></p><p class="signup-legal">By continuing, you agree to our <a href="index.html#footer">demo terms</a> and <a href="index.html#footer">privacy notice</a>.</p>
+        </div></section>
+      </div>
+      <footer class="signup-footer"><span>© 2025 FlowTask. Portfolio concept.</span><a href="mailto:hello@flowtask.example">Need help? Contact us</a></footer>
+    </main>
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
